@@ -1,0 +1,25 @@
+.git/
+.env*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.next/cache/
+node_modules/.cache/
+.cache/
+.turbo/
+coverage/
+*.map
+*.d.ts
+*.tsbuildinfo
+scripts/
+
+# Keep runtime artifacts unignored
+!dist/
+!dist/**
+!server.js
+!package.json
+!public/
+!public/**
+!node_modules/
+!node_modules/**

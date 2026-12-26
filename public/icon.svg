@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="NEON MAZE Icon">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#26114f" />
+      <stop offset="60%" stop-color="#110929" />
+      <stop offset="100%" stop-color="#090616" />
+    </radialGradient>
+    <linearGradient id="heartFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff85c0" />
+      <stop offset="45%" stop-color="#ff4d9d" />
+      <stop offset="100%" stop-color="#c9186b" />
+    </linearGradient>
+    <linearGradient id="mazeCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5af5ff" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <filter id="glowPink" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="blur1" />
+      <feGaussianBlur stdDeviation="5" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="108" fill="url(#bgGlow)" />
+
+  <!-- Subtle background grid -->
+  <g stroke="#392466" stroke-width="2" opacity="0.45">
+    <path d="M64 128H448M64 192H448M64 256H448M64 320H448M64 384H448" />
+    <path d="M128 64V448M192 64V448M256 64V448M320 64V448M384 64V448" />
+  </g>
+
+  <!-- Stylized neon maze frame -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowCyan)">
+    <path
+      d="M78 192V96a18 18 0 0 1 18-18h104M312 78h104a18 18 0 0 1 18 18v96M434 320v96a18 18 0 0 1-18 18H312M200 434H96a18 18 0 0 1-18-18v-96"
+      stroke="url(#mazeCyan)"
+      stroke-width="18"
+    />
+    <path
+      d="M128 140v52M384 140v52M128 320v52M384 320v52"
+      stroke="#5af5ff"
+      stroke-width="12"
+      opacity="0.85"
+    />
+  </g>
+
+  <!-- Accent maze bars -->
+  <g stroke="#a855f7" stroke-width="10" stroke-linecap="round" opacity="0.9">
+    <path d="M196 420h120" />
+    <path d="M196 92h120" />
+    <path d="M68 256h36" />
+    <path d="M408 256h36" />
+  </g>
+
+  <!-- Glowing neon heart -->
+  <g filter="url(#glowPink)">
+    <path
+      d="M256 368c-8-7-112-84-112-160 0-42 32-74 72-74 20 0 33 10 40 24 7-14 20-24 40-24 40 0 72 32 72 74 0 76-104 153-112 160z"
+      fill="url(#heartFill)"
+      stroke="#ffc4e1"
+      stroke-width="8"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Heart specular cartoon highlight -->
+  <path
+    d="M180 198c0-20 14-34 32-34 7 0 13 2 17 6"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="10"
+    stroke-linecap="round"
+    opacity="0.82"
+  />
+  <circle cx="192" cy="236" r="6" fill="#ffffff" opacity="0.72" />
+
+  <!-- Corner energy sparks -->
+  <g fill="#ffe066">
+    <circle cx="118" cy="118" r="7" />
+    <circle cx="394" cy="118" r="7" />
+    <circle cx="118" cy="394" r="7" />
+    <circle cx="394" cy="394" r="7" />
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "name": "NEON MAZE – Gabriel & The Android Chase",
+  "short_name": "NEON MAZE",
+  "description": "Schnelle Neon-Arcade-Jagd durch verwinkelte Labyrinthe – schnapp die Androiden, reite den Tiger und brich den Highscore.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090616",
+  "theme_color": "#090616",
+  "categories": ["games", "arcade"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
